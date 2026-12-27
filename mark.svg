@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#FFCB1F"/>
+<!-- a "p" whose missing upper bowl completes a beta -->
+<g fill="none" stroke-width="44">
+<path d="M148 190 V126 A46 46 0 0 1 240 126 A46 46 0 0 1 194 172" stroke="#E8401C"/>
+<path d="M148 346 V172 H200 A57 57 0 0 1 200 286 H148" stroke="#16151A" stroke-linejoin="miter"/>
+</g>
+</svg>
